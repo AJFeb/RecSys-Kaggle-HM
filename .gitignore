@@ -1,0 +1,43 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+test-env/
+.venv/
+venv/
+
+# Raw source data
+source_datasets/
+
+# Generated processed data
+baseline/datasets/
+
+# Model artifacts / training outputs
+baseline/models/
+
+# Kaggle submissions
+baseline/submission/
+
+# Drafts / old attempts
+exploration/
+
+# Generated data/model files
+*.csv
+*.parquet
+*.pkl
+*.pt
+*.pth
+*.joblib
+
+# Notes
+notes.txt
+
+# Secrets / environment variables
+.env
+kaggle.json
+
+# Computer/editor files
+.DS_Store
+.vscode/
